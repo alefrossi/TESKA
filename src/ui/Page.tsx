@@ -1,0 +1,2 @@
+import type { ReactNode } from 'react';
+export const Page = ({ title, lead, children, wide }: { title: string; lead?: ReactNode; children: ReactNode; wide?: boolean }) => <div className="absolute inset-0 overflow-y-auto bg-scene"><div className={`${wide ? 'max-w-[1240px]' : 'max-w-[1120px]'} mx-auto px-8 py-7 max-[820px]:px-4 max-[820px]:py-5`}><h1 className="no-print text-s4 font-semibold">{title}</h1>{lead && <p className="no-print text-[16px] leading-6 text-[#c3c9cc] mt-1.5 max-w-[72ch]">{lead}</p>}<div className="mt-6">{children}</div></div></div>;

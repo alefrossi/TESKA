@@ -1,0 +1,20 @@
+/** @type {import('tailwindcss').Config} */
+// Isti vizuelni jezik kao referentna aplikacija ("živi tehnički crtež"): četiri veličine slova, oštri uglovi, bez sjenki.
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        scene: '#2B2F32', panel: '#1B1E20', raised: '#25292C', hover: '#2E3336', field: '#131517',
+        ink: '#E6E8E8', 'ink-2': '#A3A9AC', 'ink-3': '#8B9296',
+        amber: '#E9A23B', supply: '#FF6A3D', ret: '#4AA8FF', ok: '#6FBF95', warn: '#E9A23B', crit: '#F0524A',
+      },
+      fontFamily: { sans: ['"Barlow Semi Condensed"', 'Bahnschrift', 'sans-serif'], mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'] },
+      borderColor: { line: '#383D41', line2: '#4B5155' },
+      backgroundColor: { line: '#383D41' },
+      borderRadius: { DEFAULT: '0', sm: '0', md: '0' },
+      fontSize: { s1: ['12px', '16px'], s2: ['14px', '20px'], s3: ['18px', '24px'], s4: ['28px', '32px'] },
+    },
+  },
+  plugins: [],
+};

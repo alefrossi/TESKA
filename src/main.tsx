@@ -1,0 +1,10 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import '@fontsource/barlow-semi-condensed/latin-400.css'; import '@fontsource/barlow-semi-condensed/latin-ext-400.css';
+import '@fontsource/barlow-semi-condensed/latin-600.css'; import '@fontsource/barlow-semi-condensed/latin-ext-600.css';
+import 'katex/dist/katex.min.css';
+import './index.css';
+import App from './App';
+import { useApp } from './store';
+ReactDOM.createRoot(document.getElementById('root')!).render(<React.StrictMode><App /></React.StrictMode>);
+(window as unknown as { __tf: typeof useApp }).__tf = useApp;
